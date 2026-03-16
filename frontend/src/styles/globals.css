@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:       #0b0b0e;
+  --surface:  #131318;
+  --surface2: #1a1a22;
+  --surface3: #22222c;
+  --border:   #28282f;
+  --border2:  #33333d;
+  --text:     #eaeaf5;
+  --text2:    #8888a8;
+  --text3:    #4e4e68;
+  --accent:   #7c6af7;
+  --accent2:  #5b4de0;
+  --accentg:  rgba(124,106,247,.14);
+  --green:    #3ecf8e;
+  --amber:    #f5a524;
+  --red:      #f05252;
+  --blue:     #3b9ede;
+  --pink:     #e879f9;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  height: 100vh;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar       { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+.font-display { font-family: 'Syne', sans-serif; }
+.font-mono    { font-family: 'DM Mono', monospace; }
